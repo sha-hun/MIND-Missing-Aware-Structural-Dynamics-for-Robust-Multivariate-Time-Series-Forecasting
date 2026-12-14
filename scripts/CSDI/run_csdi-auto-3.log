@@ -1,0 +1,921 @@
+nohup: ignoring input
+
+==============================================
+📊 开始处理数据集: ILI
+==============================================
+⚠️ 警告: 未找到 ILI.sh（忽略大小写）！
+尝试回退使用 etth1.sh
+✅ 成功加载配置文件: ./etth1.sh
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path ILI_missing_50.csv --model_id 7-28-CSDI_96_24 --model CSDI --data ILI_missing_50 --pred_len 24 --random_seed 2026 --enc_in 7 --dec_in 7 --c_out 7 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 11:06:38,786 - INFO - 模型总的参数数量: 0.6102M
+2026-07-31 11:06:41,650 - INFO - >>>>>>>start training : 7-28-CSDI_96_24_CSDI_ILI_missing_50_ftM_sl96_pl24_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: train  len: 557
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: val  len: 74
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: test  len: 170
+2026-07-31 11:06:50,244 - INFO - Epoch: 1 cost time: 7.106234550476074
+2026-07-31 11:07:15,499 - INFO - Epoch: 1, Steps: 69 | Train Loss: 0.9431159 Vali Loss: 32551.0625000 Test Loss: 32008.9609375
+2026-07-31 11:07:15,500 - INFO - Validation loss decreased (inf --> 32551.062500).  Saving model ...
+2026-07-31 11:07:16,430 - INFO - Updating learning rate to 0.001
+2026-07-31 11:07:26,546 - INFO - Epoch: 2 cost time: 10.115245580673218
+2026-07-31 11:07:54,798 - INFO - Epoch: 2, Steps: 69 | Train Loss: 0.4089369 Vali Loss: 820.5480347 Test Loss: 754.2230835
+2026-07-31 11:07:54,798 - INFO - Validation loss decreased (32551.062500 --> 820.548035).  Saving model ...
+2026-07-31 11:07:55,238 - INFO - Updating learning rate to 0.001
+2026-07-31 11:08:05,811 - INFO - Epoch: 3 cost time: 10.572147369384766
+2026-07-31 11:08:35,907 - INFO - Epoch: 3, Steps: 69 | Train Loss: 0.2730133 Vali Loss: 30.1305141 Test Loss: 40.0039635
+2026-07-31 11:08:35,908 - INFO - Validation loss decreased (820.548035 --> 30.130514).  Saving model ...
+2026-07-31 11:08:36,993 - INFO - Updating learning rate to 0.001
+2026-07-31 11:08:47,364 - INFO - Epoch: 4 cost time: 10.370013952255249
+2026-07-31 11:09:15,830 - INFO - Epoch: 4, Steps: 69 | Train Loss: 0.2369960 Vali Loss: 12.8291912 Test Loss: 18.3952732
+2026-07-31 11:09:15,830 - INFO - Validation loss decreased (30.130514 --> 12.829191).  Saving model ...
+2026-07-31 11:09:16,084 - INFO - Updating learning rate to 0.0008
+2026-07-31 11:09:26,183 - INFO - Epoch: 5 cost time: 10.098758459091187
+2026-07-31 11:09:54,167 - INFO - Epoch: 5, Steps: 69 | Train Loss: 0.2169333 Vali Loss: 2.2921081 Test Loss: 5.6673489
+2026-07-31 11:09:54,168 - INFO - Validation loss decreased (12.829191 --> 2.292108).  Saving model ...
+2026-07-31 11:09:54,445 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 11:10:05,662 - INFO - Epoch: 6 cost time: 11.21625542640686
+2026-07-31 11:10:34,962 - INFO - Epoch: 6, Steps: 69 | Train Loss: 0.1985526 Vali Loss: 2.8069594 Test Loss: 6.3688126
+2026-07-31 11:10:34,962 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:10:34,962 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 11:10:45,370 - INFO - Epoch: 7 cost time: 10.406655311584473
+2026-07-31 11:11:10,541 - INFO - Epoch: 7, Steps: 69 | Train Loss: 0.1988483 Vali Loss: 16.1941986 Test Loss: 29.2984505
+2026-07-31 11:11:10,542 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 11:11:10,543 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 11:11:17,366 - INFO - Epoch: 8 cost time: 6.822511911392212
+2026-07-31 11:11:37,968 - INFO - Epoch: 8, Steps: 69 | Train Loss: 0.2116008 Vali Loss: 2.7368908 Test Loss: 6.5330348
+2026-07-31 11:11:37,968 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 11:11:37,969 - INFO - Updating learning rate to 0.0003276800000000001
+2026-07-31 11:11:44,539 - INFO - Epoch: 9 cost time: 6.569923639297485
+2026-07-31 11:12:04,777 - INFO - Epoch: 9, Steps: 69 | Train Loss: 0.1644577 Vali Loss: 5.8496585 Test Loss: 8.7083626
+2026-07-31 11:12:04,777 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 11:12:04,777 - INFO - Updating learning rate to 0.0002621440000000001
+2026-07-31 11:12:11,462 - INFO - Epoch: 10 cost time: 6.684388637542725
+2026-07-31 11:12:31,548 - INFO - Epoch: 10, Steps: 69 | Train Loss: 0.1874424 Vali Loss: 9.8514614 Test Loss: 12.8065157
+2026-07-31 11:12:31,548 - INFO - EarlyStopping counter: 5 out of 5
+2026-07-31 11:12:31,548 - INFO - Early stopping
+2026-07-31 11:12:32,444 - INFO - >>>>>>>testing : 7-28-CSDI_96_24_CSDI_ILI_missing_50_ftM_sl96_pl24_cycle24_seed2026<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: test  len: 170
+2026-07-31 11:12:55,810 - INFO - Total Inference Time: 14.1476 s
+2026-07-31 11:12:55,810 - [ILI_missing_50 | PL:24] - INFO - Total Inference Time: 14.1476 s
+mse:5.714046642827053, mae:1.6392282416506643
+2026-07-31 11:12:55,812 - INFO - mse:5.714046642827053, mae:1.6392282416506643
+✅ [成功] 7-28-CSDI_ILI_mr50_pl24_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path ILI_missing_50.csv --model_id 7-28-CSDI_96_36 --model CSDI --data ILI_missing_50 --pred_len 36 --random_seed 2026 --enc_in 7 --dec_in 7 --c_out 7 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 11:13:08,803 - INFO - 模型总的参数数量: 0.6102M
+2026-07-31 11:13:12,160 - INFO - >>>>>>>start training : 7-28-CSDI_96_36_CSDI_ILI_missing_50_ftM_sl96_pl36_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: train  len: 545
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: val  len: 62
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: test  len: 158
+2026-07-31 11:13:20,463 - INFO - Epoch: 1 cost time: 7.02915096282959
+2026-07-31 11:13:38,443 - INFO - Epoch: 1, Steps: 68 | Train Loss: 0.9440964 Vali Loss: 32722.5175781 Test Loss: 32938.3515625
+2026-07-31 11:13:38,451 - INFO - Validation loss decreased (inf --> 32722.517578).  Saving model ...
+2026-07-31 11:13:39,142 - INFO - Updating learning rate to 0.001
+2026-07-31 11:13:45,402 - INFO - Epoch: 2 cost time: 6.259276390075684
+2026-07-31 11:14:03,291 - INFO - Epoch: 2, Steps: 68 | Train Loss: 0.4234497 Vali Loss: 969.2387695 Test Loss: 948.8919678
+2026-07-31 11:14:03,291 - INFO - Validation loss decreased (32722.517578 --> 969.238770).  Saving model ...
+2026-07-31 11:14:06,212 - INFO - Updating learning rate to 0.001
+2026-07-31 11:14:12,163 - INFO - Epoch: 3 cost time: 5.950668096542358
+2026-07-31 11:14:29,742 - INFO - Epoch: 3, Steps: 68 | Train Loss: 0.2680425 Vali Loss: 156.1964111 Test Loss: 198.0100098
+2026-07-31 11:14:29,743 - INFO - Validation loss decreased (969.238770 --> 156.196411).  Saving model ...
+2026-07-31 11:14:30,235 - INFO - Updating learning rate to 0.001
+2026-07-31 11:14:36,367 - INFO - Epoch: 4 cost time: 6.130681753158569
+2026-07-31 11:14:53,220 - INFO - Epoch: 4, Steps: 68 | Train Loss: 0.2408183 Vali Loss: 14.1646471 Test Loss: 29.1845551
+2026-07-31 11:14:53,221 - INFO - Validation loss decreased (156.196411 --> 14.164647).  Saving model ...
+2026-07-31 11:14:53,504 - INFO - Updating learning rate to 0.0008
+2026-07-31 11:14:59,717 - INFO - Epoch: 5 cost time: 6.212688684463501
+2026-07-31 11:15:16,970 - INFO - Epoch: 5, Steps: 68 | Train Loss: 0.2159490 Vali Loss: 1.9335700 Test Loss: 7.5060682
+2026-07-31 11:15:16,970 - INFO - Validation loss decreased (14.164647 --> 1.933570).  Saving model ...
+2026-07-31 11:15:17,839 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 11:15:24,214 - INFO - Epoch: 6 cost time: 6.37438178062439
+2026-07-31 11:16:05,034 - INFO - Epoch: 6, Steps: 68 | Train Loss: 0.2051305 Vali Loss: 1.1899507 Test Loss: 5.8614011
+2026-07-31 11:16:05,036 - INFO - Validation loss decreased (1.933570 --> 1.189951).  Saving model ...
+2026-07-31 11:16:05,545 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 11:16:32,657 - INFO - Epoch: 7 cost time: 27.111291885375977
+2026-07-31 11:17:05,980 - INFO - Epoch: 7, Steps: 68 | Train Loss: 0.1969620 Vali Loss: 1.7041571 Test Loss: 5.4505396
+2026-07-31 11:17:05,981 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:17:05,981 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 11:17:15,289 - INFO - Epoch: 8 cost time: 9.30692172050476
+2026-07-31 11:17:41,246 - INFO - Epoch: 8, Steps: 68 | Train Loss: 0.2172558 Vali Loss: 2.0009751 Test Loss: 5.8640594
+2026-07-31 11:17:41,247 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 11:17:41,247 - INFO - Updating learning rate to 0.0003276800000000001
+2026-07-31 11:17:50,741 - INFO - Epoch: 9 cost time: 9.4932382106781
+2026-07-31 11:18:16,274 - INFO - Epoch: 9, Steps: 68 | Train Loss: 0.1711562 Vali Loss: 3.3157098 Test Loss: 6.6300383
+2026-07-31 11:18:16,275 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 11:18:16,275 - INFO - Updating learning rate to 0.0002621440000000001
+2026-07-31 11:18:25,672 - INFO - Epoch: 10 cost time: 9.396346092224121
+2026-07-31 11:18:51,601 - INFO - Epoch: 10, Steps: 68 | Train Loss: 0.1893734 Vali Loss: 1.6781766 Test Loss: 5.1583471
+2026-07-31 11:18:51,601 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 11:18:51,601 - INFO - Updating learning rate to 0.0002097152000000001
+2026-07-31 11:19:01,955 - INFO - Epoch: 11 cost time: 10.352895975112915
+2026-07-31 11:19:27,610 - INFO - Epoch: 11, Steps: 68 | Train Loss: 0.1726894 Vali Loss: 1.3992089 Test Loss: 5.6579890
+2026-07-31 11:19:27,611 - INFO - EarlyStopping counter: 5 out of 5
+2026-07-31 11:19:27,611 - INFO - Early stopping
+2026-07-31 11:19:28,807 - INFO - >>>>>>>testing : 7-28-CSDI_96_36_CSDI_ILI_missing_50_ftM_sl96_pl36_cycle24_seed2026<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: test  len: 158
+2026-07-31 11:19:51,613 - INFO - Total Inference Time: 18.3683 s
+2026-07-31 11:19:51,613 - [ILI_missing_50 | PL:36] - INFO - Total Inference Time: 18.3683 s
+mse:5.799754382856452, mae:1.5428254118113243
+2026-07-31 11:19:51,615 - INFO - mse:5.799754382856452, mae:1.5428254118113243
+✅ [成功] 7-28-CSDI_ILI_mr50_pl36_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path ILI_missing_50.csv --model_id 7-28-CSDI_96_48 --model CSDI --data ILI_missing_50 --pred_len 48 --random_seed 2026 --enc_in 7 --dec_in 7 --c_out 7 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 11:20:07,183 - INFO - 模型总的参数数量: 0.6102M
+2026-07-31 11:20:08,383 - INFO - >>>>>>>start training : 7-28-CSDI_96_48_CSDI_ILI_missing_50_ftM_sl96_pl48_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: train  len: 533
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: val  len: 50
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: test  len: 146
+2026-07-31 11:20:19,644 - INFO - Epoch: 1 cost time: 10.45849061012268
+2026-07-31 11:20:45,050 - INFO - Epoch: 1, Steps: 66 | Train Loss: 0.9461472 Vali Loss: 33782.3476562 Test Loss: 33324.0664062
+2026-07-31 11:20:45,050 - INFO - Validation loss decreased (inf --> 33782.347656).  Saving model ...
+2026-07-31 11:20:45,500 - INFO - Updating learning rate to 0.001
+2026-07-31 11:20:56,767 - INFO - Epoch: 2 cost time: 11.266291379928589
+2026-07-31 11:21:23,736 - INFO - Epoch: 2, Steps: 66 | Train Loss: 0.4158336 Vali Loss: 191.5176849 Test Loss: 207.2323608
+2026-07-31 11:21:23,737 - INFO - Validation loss decreased (33782.347656 --> 191.517685).  Saving model ...
+2026-07-31 11:21:24,213 - INFO - Updating learning rate to 0.001
+2026-07-31 11:21:35,383 - INFO - Epoch: 3 cost time: 11.169237613677979
+2026-07-31 11:22:00,142 - INFO - Epoch: 3, Steps: 66 | Train Loss: 0.2622752 Vali Loss: 26.2083054 Test Loss: 32.3747787
+2026-07-31 11:22:00,143 - INFO - Validation loss decreased (191.517685 --> 26.208305).  Saving model ...
+2026-07-31 11:22:00,408 - INFO - Updating learning rate to 0.001
+2026-07-31 11:22:11,252 - INFO - Epoch: 4 cost time: 10.843652248382568
+2026-07-31 11:22:35,923 - INFO - Epoch: 4, Steps: 66 | Train Loss: 0.2408946 Vali Loss: 40.2721863 Test Loss: 59.1814919
+2026-07-31 11:22:35,923 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:22:35,923 - INFO - Updating learning rate to 0.0008
+2026-07-31 11:22:46,461 - INFO - Epoch: 5 cost time: 10.537148475646973
+2026-07-31 11:23:11,642 - INFO - Epoch: 5, Steps: 66 | Train Loss: 0.2133976 Vali Loss: 1.2029057 Test Loss: 5.8100562
+2026-07-31 11:23:11,643 - INFO - Validation loss decreased (26.208305 --> 1.202906).  Saving model ...
+2026-07-31 11:23:11,896 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 11:23:24,569 - INFO - Epoch: 6 cost time: 12.672110557556152
+2026-07-31 11:23:49,857 - INFO - Epoch: 6, Steps: 66 | Train Loss: 0.2176542 Vali Loss: 2.5775311 Test Loss: 6.5205388
+2026-07-31 11:23:49,858 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:23:49,858 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 11:24:00,279 - INFO - Epoch: 7 cost time: 10.419718742370605
+2026-07-31 11:24:26,347 - INFO - Epoch: 7, Steps: 66 | Train Loss: 0.1888827 Vali Loss: 4.4775386 Test Loss: 9.7873964
+2026-07-31 11:24:26,347 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 11:24:26,347 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 11:24:37,267 - INFO - Epoch: 8 cost time: 10.918644905090332
+2026-07-31 11:25:02,163 - INFO - Epoch: 8, Steps: 66 | Train Loss: 0.2136523 Vali Loss: 1.3650314 Test Loss: 5.6914406
+2026-07-31 11:25:02,163 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 11:25:02,164 - INFO - Updating learning rate to 0.0003276800000000001
+2026-07-31 11:25:12,949 - INFO - Epoch: 9 cost time: 10.783851146697998
+2026-07-31 11:25:39,515 - INFO - Epoch: 9, Steps: 66 | Train Loss: 0.1838316 Vali Loss: 2.1548226 Test Loss: 5.4473929
+2026-07-31 11:25:39,515 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 11:25:39,516 - INFO - Updating learning rate to 0.0002621440000000001
+2026-07-31 11:25:50,299 - INFO - Epoch: 10 cost time: 10.782821893692017
+2026-07-31 11:26:15,863 - INFO - Epoch: 10, Steps: 66 | Train Loss: 0.1944786 Vali Loss: 1.4437938 Test Loss: 5.7532287
+2026-07-31 11:26:15,864 - INFO - EarlyStopping counter: 5 out of 5
+2026-07-31 11:26:15,864 - INFO - Early stopping
+2026-07-31 11:26:17,040 - INFO - >>>>>>>testing : 7-28-CSDI_96_48_CSDI_ILI_missing_50_ftM_sl96_pl48_cycle24_seed2026<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: test  len: 146
+2026-07-31 11:26:36,674 - INFO - Total Inference Time: 17.1857 s
+2026-07-31 11:26:36,674 - [ILI_missing_50 | PL:48] - INFO - Total Inference Time: 17.1857 s
+mse:5.8778209026856745, mae:1.6069411385393733
+2026-07-31 11:26:36,677 - INFO - mse:5.8778209026856745, mae:1.6069411385393733
+✅ [成功] 7-28-CSDI_ILI_mr50_pl48_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path ILI_missing_50.csv --model_id 7-28-CSDI_96_60 --model CSDI --data ILI_missing_50 --pred_len 60 --random_seed 2026 --enc_in 7 --dec_in 7 --c_out 7 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 11:26:51,826 - INFO - 模型总的参数数量: 0.6102M
+2026-07-31 11:26:52,820 - INFO - >>>>>>>start training : 7-28-CSDI_96_60_CSDI_ILI_missing_50_ftM_sl96_pl60_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: train  len: 521
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: val  len: 38
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: test  len: 134
+2026-07-31 11:27:02,274 - INFO - Epoch: 1 cost time: 8.509387016296387
+2026-07-31 11:27:25,393 - INFO - Epoch: 1, Steps: 65 | Train Loss: 0.9545983 Vali Loss: 33379.7226562 Test Loss: 34213.6250000
+2026-07-31 11:27:25,394 - INFO - Validation loss decreased (inf --> 33379.722656).  Saving model ...
+2026-07-31 11:27:25,622 - INFO - Updating learning rate to 0.001
+2026-07-31 11:27:37,578 - INFO - Epoch: 2 cost time: 11.953923225402832
+2026-07-31 11:28:00,808 - INFO - Epoch: 2, Steps: 65 | Train Loss: 0.4196062 Vali Loss: 407.4438171 Test Loss: 426.9590149
+2026-07-31 11:28:00,810 - INFO - Validation loss decreased (33379.722656 --> 407.443817).  Saving model ...
+2026-07-31 11:28:01,036 - INFO - Updating learning rate to 0.001
+2026-07-31 11:28:11,453 - INFO - Epoch: 3 cost time: 10.415953874588013
+2026-07-31 11:28:36,167 - INFO - Epoch: 3, Steps: 65 | Train Loss: 0.2573402 Vali Loss: 15.0794392 Test Loss: 19.2160454
+2026-07-31 11:28:36,168 - INFO - Validation loss decreased (407.443817 --> 15.079439).  Saving model ...
+2026-07-31 11:28:36,434 - INFO - Updating learning rate to 0.001
+2026-07-31 11:28:46,134 - INFO - Epoch: 4 cost time: 9.699643611907959
+2026-07-31 11:29:11,158 - INFO - Epoch: 4, Steps: 65 | Train Loss: 0.2419308 Vali Loss: 3.8085771 Test Loss: 8.2266150
+2026-07-31 11:29:11,159 - INFO - Validation loss decreased (15.079439 --> 3.808577).  Saving model ...
+2026-07-31 11:29:11,424 - INFO - Updating learning rate to 0.0008
+2026-07-31 11:29:21,039 - INFO - Epoch: 5 cost time: 9.61181378364563
+2026-07-31 11:29:46,550 - INFO - Epoch: 5, Steps: 65 | Train Loss: 0.2051326 Vali Loss: 74.7423859 Test Loss: 85.2065582
+2026-07-31 11:29:46,550 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:29:46,551 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 11:29:57,221 - INFO - Epoch: 6 cost time: 10.669572591781616
+2026-07-31 11:30:21,661 - INFO - Epoch: 6, Steps: 65 | Train Loss: 0.2135115 Vali Loss: 11.8422546 Test Loss: 13.6798983
+2026-07-31 11:30:21,662 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 11:30:21,662 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 11:30:31,858 - INFO - Epoch: 7 cost time: 10.195400953292847
+2026-07-31 11:30:57,679 - INFO - Epoch: 7, Steps: 65 | Train Loss: 0.1951234 Vali Loss: 4.5418720 Test Loss: 8.0128107
+2026-07-31 11:30:57,679 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 11:30:57,679 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 11:31:07,681 - INFO - Epoch: 8 cost time: 10.001118183135986
+2026-07-31 11:31:33,265 - INFO - Epoch: 8, Steps: 65 | Train Loss: 0.2086614 Vali Loss: 8.1742935 Test Loss: 9.6905718
+2026-07-31 11:31:33,265 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 11:31:33,266 - INFO - Updating learning rate to 0.0003276800000000001
+2026-07-31 11:31:43,211 - INFO - Epoch: 9 cost time: 9.944998502731323
+2026-07-31 11:32:08,681 - INFO - Epoch: 9, Steps: 65 | Train Loss: 0.1788032 Vali Loss: 2.5543101 Test Loss: 6.3676066
+2026-07-31 11:32:08,682 - INFO - Validation loss decreased (3.808577 --> 2.554310).  Saving model ...
+2026-07-31 11:32:09,068 - INFO - Updating learning rate to 0.0002621440000000001
+2026-07-31 11:32:21,184 - INFO - Epoch: 10 cost time: 12.114806890487671
+2026-07-31 11:32:45,860 - INFO - Epoch: 10, Steps: 65 | Train Loss: 0.1870248 Vali Loss: 3.2681499 Test Loss: 6.1227455
+2026-07-31 11:32:45,861 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:32:45,861 - INFO - Updating learning rate to 0.0002097152000000001
+2026-07-31 11:32:56,677 - INFO - Epoch: 11 cost time: 10.81526494026184
+2026-07-31 11:33:22,233 - INFO - Epoch: 11, Steps: 65 | Train Loss: 0.1695362 Vali Loss: 1.8342443 Test Loss: 5.9515510
+2026-07-31 11:33:22,233 - INFO - Validation loss decreased (2.554310 --> 1.834244).  Saving model ...
+2026-07-31 11:33:22,487 - INFO - Updating learning rate to 0.0001677721600000001
+2026-07-31 11:33:33,278 - INFO - Epoch: 12 cost time: 10.790959596633911
+2026-07-31 11:33:58,276 - INFO - Epoch: 12, Steps: 65 | Train Loss: 0.1706429 Vali Loss: 1.9427191 Test Loss: 5.9894767
+2026-07-31 11:33:58,276 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:33:58,276 - INFO - Updating learning rate to 0.00013421772800000008
+2026-07-31 11:34:08,418 - INFO - Epoch: 13 cost time: 10.1413733959198
+2026-07-31 11:34:33,187 - INFO - Epoch: 13, Steps: 65 | Train Loss: 0.1862180 Vali Loss: 2.2319107 Test Loss: 6.1279097
+2026-07-31 11:34:33,187 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 11:34:33,188 - INFO - Updating learning rate to 0.00010737418240000006
+2026-07-31 11:34:45,276 - INFO - Epoch: 14 cost time: 12.08749508857727
+2026-07-31 11:35:09,773 - INFO - Epoch: 14, Steps: 65 | Train Loss: 0.1787229 Vali Loss: 1.9406288 Test Loss: 6.1064053
+2026-07-31 11:35:09,773 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 11:35:09,774 - INFO - Updating learning rate to 8.589934592000005e-05
+2026-07-31 11:35:20,566 - INFO - Epoch: 15 cost time: 10.792115926742554
+2026-07-31 11:35:45,863 - INFO - Epoch: 15, Steps: 65 | Train Loss: 0.1663954 Vali Loss: 1.9637403 Test Loss: 6.0311985
+2026-07-31 11:35:45,863 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 11:35:45,864 - INFO - Updating learning rate to 6.871947673600005e-05
+2026-07-31 11:35:55,236 - INFO - Epoch: 16 cost time: 9.371614933013916
+2026-07-31 11:36:20,121 - INFO - Epoch: 16, Steps: 65 | Train Loss: 0.1778605 Vali Loss: 1.7184930 Test Loss: 5.8944077
+2026-07-31 11:36:20,121 - INFO - Validation loss decreased (1.834244 --> 1.718493).  Saving model ...
+2026-07-31 11:36:20,860 - INFO - Updating learning rate to 5.497558138880004e-05
+2026-07-31 11:36:30,635 - INFO - Epoch: 17 cost time: 9.773581266403198
+2026-07-31 11:36:56,156 - INFO - Epoch: 17, Steps: 65 | Train Loss: 0.1655803 Vali Loss: 1.6429467 Test Loss: 6.0624199
+2026-07-31 11:36:56,157 - INFO - Validation loss decreased (1.718493 --> 1.642947).  Saving model ...
+2026-07-31 11:36:56,422 - INFO - Updating learning rate to 4.398046511104004e-05
+2026-07-31 11:37:08,819 - INFO - Epoch: 18 cost time: 12.396703958511353
+2026-07-31 11:37:33,387 - INFO - Epoch: 18, Steps: 65 | Train Loss: 0.1669732 Vali Loss: 2.1673324 Test Loss: 6.0393176
+2026-07-31 11:37:33,387 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:37:33,387 - INFO - Updating learning rate to 3.518437208883203e-05
+2026-07-31 11:37:43,272 - INFO - Epoch: 19 cost time: 9.884074687957764
+2026-07-31 11:38:08,473 - INFO - Epoch: 19, Steps: 65 | Train Loss: 0.1808193 Vali Loss: 2.2877026 Test Loss: 5.9614582
+2026-07-31 11:38:08,474 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 11:38:08,474 - INFO - Updating learning rate to 2.8147497671065623e-05
+2026-07-31 11:38:18,973 - INFO - Epoch: 20 cost time: 10.49843430519104
+2026-07-31 11:38:44,439 - INFO - Epoch: 20, Steps: 65 | Train Loss: 0.1771885 Vali Loss: 2.2051919 Test Loss: 5.8919611
+2026-07-31 11:38:44,439 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 11:38:44,439 - INFO - Updating learning rate to 2.2517998136852502e-05
+2026-07-31 11:38:45,699 - INFO - >>>>>>>testing : 7-28-CSDI_96_60_CSDI_ILI_missing_50_ftM_sl96_pl60_cycle24_seed2026<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 7，use_miss = 1
+use_miss= 1  flag: test  len: 134
+2026-07-31 11:39:07,780 - INFO - Total Inference Time: 19.4048 s
+2026-07-31 11:39:07,780 - [ILI_missing_50 | PL:60] - INFO - Total Inference Time: 19.4048 s
+mse:5.994403123889481, mae:1.6550156930192785
+2026-07-31 11:39:07,782 - INFO - mse:5.994403123889481, mae:1.6550156930192785
+✅ [成功] 7-28-CSDI_ILI_mr50_pl60_seed2026
+
+==============================================
+📊 开始处理数据集: NYSE
+==============================================
+⚠️ 警告: 未找到 NYSE.sh（忽略大小写）！
+尝试回退使用 etth1.sh
+✅ 成功加载配置文件: ./etth1.sh
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path NYSE_missing_50.csv --model_id 7-28-CSDI_96_24 --model CSDI --data NYSE_missing_50 --pred_len 24 --random_seed 2026 --enc_in 5 --dec_in 5 --c_out 5 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 11:39:23,685 - INFO - 模型总的参数数量: 0.6102M
+2026-07-31 11:39:24,892 - INFO - >>>>>>>start training : 7-28-CSDI_96_24_CSDI_NYSE_missing_50_ftM_sl96_pl24_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: train  len: 751
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: val  len: 103
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: test  len: 225
+2026-07-31 11:39:39,490 - INFO - Epoch: 1 cost time: 13.83266019821167
+2026-07-31 11:40:19,102 - INFO - Epoch: 1, Steps: 93 | Train Loss: 0.9079032 Vali Loss: 26686.3125000 Test Loss: 26949.8300781
+2026-07-31 11:40:19,108 - INFO - Validation loss decreased (inf --> 26686.312500).  Saving model ...
+2026-07-31 11:40:20,540 - INFO - Updating learning rate to 0.001
+2026-07-31 11:40:32,972 - INFO - Epoch: 2 cost time: 12.431233882904053
+2026-07-31 11:41:12,856 - INFO - Epoch: 2, Steps: 93 | Train Loss: 0.2458827 Vali Loss: 0.6666982 Test Loss: 0.2249021
+2026-07-31 11:41:12,856 - INFO - Validation loss decreased (26686.312500 --> 0.666698).  Saving model ...
+2026-07-31 11:41:15,301 - INFO - Updating learning rate to 0.001
+2026-07-31 11:41:29,176 - INFO - Epoch: 3 cost time: 13.874120473861694
+2026-07-31 11:42:10,069 - INFO - Epoch: 3, Steps: 93 | Train Loss: 0.1425632 Vali Loss: 0.1235081 Test Loss: 0.2127601
+2026-07-31 11:42:10,070 - INFO - Validation loss decreased (0.666698 --> 0.123508).  Saving model ...
+2026-07-31 11:42:10,292 - INFO - Updating learning rate to 0.001
+2026-07-31 11:42:24,142 - INFO - Epoch: 4 cost time: 13.849644422531128
+2026-07-31 11:43:03,856 - INFO - Epoch: 4, Steps: 93 | Train Loss: 0.1066131 Vali Loss: 0.0866296 Test Loss: 0.2253266
+2026-07-31 11:43:03,856 - INFO - Validation loss decreased (0.123508 --> 0.086630).  Saving model ...
+2026-07-31 11:43:04,169 - INFO - Updating learning rate to 0.0008
+2026-07-31 11:43:17,807 - INFO - Epoch: 5 cost time: 13.636932134628296
+2026-07-31 11:43:58,160 - INFO - Epoch: 5, Steps: 93 | Train Loss: 0.0911047 Vali Loss: 0.1653294 Test Loss: 0.4197223
+2026-07-31 11:43:58,160 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:43:58,160 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 11:44:11,670 - INFO - Epoch: 6 cost time: 13.50924563407898
+2026-07-31 11:44:51,063 - INFO - Epoch: 6, Steps: 93 | Train Loss: 0.0855342 Vali Loss: 0.1685277 Test Loss: 0.4275497
+2026-07-31 11:44:51,063 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 11:44:51,064 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 11:45:04,173 - INFO - Epoch: 7 cost time: 13.108529329299927
+2026-07-31 11:45:43,005 - INFO - Epoch: 7, Steps: 93 | Train Loss: 0.0672419 Vali Loss: 0.2202856 Test Loss: 0.5148040
+2026-07-31 11:45:43,005 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 11:45:43,005 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 11:45:57,862 - INFO - Epoch: 8 cost time: 14.856038808822632
+2026-07-31 11:46:36,073 - INFO - Epoch: 8, Steps: 93 | Train Loss: 0.0596911 Vali Loss: 0.1883824 Test Loss: 0.4863194
+2026-07-31 11:46:36,073 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 11:46:36,073 - INFO - Updating learning rate to 0.0003276800000000001
+2026-07-31 11:46:50,801 - INFO - Epoch: 9 cost time: 14.71863317489624
+2026-07-31 11:47:30,662 - INFO - Epoch: 9, Steps: 93 | Train Loss: 0.0677528 Vali Loss: 0.2431090 Test Loss: 0.5648026
+2026-07-31 11:47:30,663 - INFO - EarlyStopping counter: 5 out of 5
+2026-07-31 11:47:30,663 - INFO - Early stopping
+2026-07-31 11:47:32,320 - INFO - >>>>>>>testing : 7-28-CSDI_96_24_CSDI_NYSE_missing_50_ftM_sl96_pl24_cycle24_seed2026<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: test  len: 225
+2026-07-31 11:48:03,990 - INFO - Total Inference Time: 26.8473 s
+2026-07-31 11:48:03,990 - [NYSE_missing_50 | PL:24] - INFO - Total Inference Time: 26.8473 s
+mse:0.5514512045118544, mae:0.3888092320760091
+2026-07-31 11:48:03,992 - INFO - mse:0.5514512045118544, mae:0.3888092320760091
+✅ [成功] 7-28-CSDI_NYSE_mr50_pl24_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path NYSE_missing_50.csv --model_id 7-28-CSDI_96_36 --model CSDI --data NYSE_missing_50 --pred_len 36 --random_seed 2026 --enc_in 5 --dec_in 5 --c_out 5 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 11:48:19,676 - INFO - 模型总的参数数量: 0.6102M
+2026-07-31 11:48:20,939 - INFO - >>>>>>>start training : 7-28-CSDI_96_36_CSDI_NYSE_missing_50_ftM_sl96_pl36_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: train  len: 739
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: val  len: 91
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: test  len: 213
+2026-07-31 11:48:35,613 - INFO - Epoch: 1 cost time: 13.940677165985107
+2026-07-31 11:49:16,253 - INFO - Epoch: 1, Steps: 92 | Train Loss: 0.9005452 Vali Loss: 26539.4824219 Test Loss: 26443.1875000
+2026-07-31 11:49:16,259 - INFO - Validation loss decreased (inf --> 26539.482422).  Saving model ...
+2026-07-31 11:49:19,329 - INFO - Updating learning rate to 0.001
+2026-07-31 11:49:51,863 - INFO - Epoch: 2 cost time: 32.53207015991211
+2026-07-31 11:50:44,083 - INFO - Epoch: 2, Steps: 92 | Train Loss: 0.2464969 Vali Loss: 0.6698635 Test Loss: 0.5934905
+2026-07-31 11:50:44,084 - INFO - Validation loss decreased (26539.482422 --> 0.669863).  Saving model ...
+2026-07-31 11:50:45,017 - INFO - Updating learning rate to 0.001
+2026-07-31 11:50:58,890 - INFO - Epoch: 3 cost time: 13.872672319412231
+2026-07-31 11:51:36,271 - INFO - Epoch: 3, Steps: 92 | Train Loss: 0.1255599 Vali Loss: 0.0695679 Test Loss: 0.3591572
+2026-07-31 11:51:36,272 - INFO - Validation loss decreased (0.669863 --> 0.069568).  Saving model ...
+2026-07-31 11:51:36,572 - INFO - Updating learning rate to 0.001
+2026-07-31 11:51:50,132 - INFO - Epoch: 4 cost time: 13.558984279632568
+2026-07-31 11:52:27,712 - INFO - Epoch: 4, Steps: 92 | Train Loss: 0.0946742 Vali Loss: 0.0864265 Test Loss: 0.3032352
+2026-07-31 11:52:27,713 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:52:27,713 - INFO - Updating learning rate to 0.0008
+2026-07-31 11:52:43,507 - INFO - Epoch: 5 cost time: 15.793249130249023
+2026-07-31 11:53:21,056 - INFO - Epoch: 5, Steps: 92 | Train Loss: 0.0905536 Vali Loss: 0.1541764 Test Loss: 0.4449082
+2026-07-31 11:53:21,056 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 11:53:21,056 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 11:53:34,721 - INFO - Epoch: 6 cost time: 13.664509534835815
+2026-07-31 11:54:12,057 - INFO - Epoch: 6, Steps: 92 | Train Loss: 0.0891150 Vali Loss: 0.2642791 Test Loss: 0.6067054
+2026-07-31 11:54:12,057 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 11:54:12,057 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 11:54:27,161 - INFO - Epoch: 7 cost time: 15.103177785873413
+2026-07-31 11:55:05,388 - INFO - Epoch: 7, Steps: 92 | Train Loss: 0.0739149 Vali Loss: 0.3154812 Test Loss: 0.7129440
+2026-07-31 11:55:05,388 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 11:55:05,389 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 11:55:21,087 - INFO - Epoch: 8 cost time: 15.697069644927979
+2026-07-31 11:55:57,885 - INFO - Epoch: 8, Steps: 92 | Train Loss: 0.0617016 Vali Loss: 0.2037428 Test Loss: 0.5723048
+2026-07-31 11:55:57,885 - INFO - EarlyStopping counter: 5 out of 5
+2026-07-31 11:55:57,885 - INFO - Early stopping
+2026-07-31 11:55:59,171 - INFO - >>>>>>>testing : 7-28-CSDI_96_36_CSDI_NYSE_missing_50_ftM_sl96_pl36_cycle24_seed2026<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: test  len: 213
+2026-07-31 11:56:32,656 - INFO - Total Inference Time: 25.2994 s
+2026-07-31 11:56:32,657 - [NYSE_missing_50 | PL:36] - INFO - Total Inference Time: 25.2994 s
+mse:0.25196227509961755, mae:0.40788668024085994
+2026-07-31 11:56:32,694 - INFO - mse:0.25196227509961755, mae:0.40788668024085994
+✅ [成功] 7-28-CSDI_NYSE_mr50_pl36_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path NYSE_missing_50.csv --model_id 7-28-CSDI_96_48 --model CSDI --data NYSE_missing_50 --pred_len 48 --random_seed 2026 --enc_in 5 --dec_in 5 --c_out 5 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 11:56:48,386 - INFO - 模型总的参数数量: 0.6102M
+2026-07-31 11:56:49,615 - INFO - >>>>>>>start training : 7-28-CSDI_96_48_CSDI_NYSE_missing_50_ftM_sl96_pl48_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: train  len: 727
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: val  len: 79
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: test  len: 201
+2026-07-31 11:57:08,548 - INFO - Epoch: 1 cost time: 15.811774969100952
+2026-07-31 11:57:42,784 - INFO - Epoch: 1, Steps: 90 | Train Loss: 0.9049959 Vali Loss: 27556.6347656 Test Loss: 26743.9453125
+2026-07-31 11:57:42,785 - INFO - Validation loss decreased (inf --> 27556.634766).  Saving model ...
+2026-07-31 11:57:44,700 - INFO - Updating learning rate to 0.001
+2026-07-31 11:57:57,214 - INFO - Epoch: 2 cost time: 12.51295256614685
+2026-07-31 11:58:27,008 - INFO - Epoch: 2, Steps: 90 | Train Loss: 0.2486422 Vali Loss: 2.1798365 Test Loss: 1.1704350
+2026-07-31 11:58:27,014 - INFO - Validation loss decreased (27556.634766 --> 2.179837).  Saving model ...
+2026-07-31 11:58:28,122 - INFO - Updating learning rate to 0.001
+2026-07-31 11:58:37,867 - INFO - Epoch: 3 cost time: 9.743573188781738
+2026-07-31 11:59:07,598 - INFO - Epoch: 3, Steps: 90 | Train Loss: 0.1206885 Vali Loss: 0.3964793 Test Loss: 0.9164743
+2026-07-31 11:59:07,598 - INFO - Validation loss decreased (2.179837 --> 0.396479).  Saving model ...
+2026-07-31 11:59:07,865 - INFO - Updating learning rate to 0.001
+2026-07-31 11:59:17,368 - INFO - Epoch: 4 cost time: 9.502365589141846
+2026-07-31 11:59:44,611 - INFO - Epoch: 4, Steps: 90 | Train Loss: 0.0933665 Vali Loss: 0.4800776 Test Loss: 0.9192725
+2026-07-31 11:59:44,611 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 11:59:44,611 - INFO - Updating learning rate to 0.0008
+2026-07-31 11:59:54,154 - INFO - Epoch: 5 cost time: 9.53639030456543
+2026-07-31 12:00:21,183 - INFO - Epoch: 5, Steps: 90 | Train Loss: 0.0905117 Vali Loss: 0.1079507 Test Loss: 0.1464509
+2026-07-31 12:00:21,183 - INFO - Validation loss decreased (0.396479 --> 0.107951).  Saving model ...
+2026-07-31 12:00:21,480 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 12:00:31,061 - INFO - Epoch: 6 cost time: 9.580182552337646
+2026-07-31 12:00:59,054 - INFO - Epoch: 6, Steps: 90 | Train Loss: 0.0914092 Vali Loss: 0.1678425 Test Loss: 0.5009236
+2026-07-31 12:00:59,054 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 12:00:59,054 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 12:01:08,685 - INFO - Epoch: 7 cost time: 9.62938666343689
+2026-07-31 12:01:35,800 - INFO - Epoch: 7, Steps: 90 | Train Loss: 0.0668895 Vali Loss: 0.5495564 Test Loss: 1.0868886
+2026-07-31 12:01:35,800 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 12:01:35,800 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 12:01:45,451 - INFO - Epoch: 8 cost time: 9.650068998336792
+2026-07-31 12:02:11,888 - INFO - Epoch: 8, Steps: 90 | Train Loss: 0.0714588 Vali Loss: 0.5842979 Test Loss: 1.0831587
+2026-07-31 12:02:11,888 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 12:02:11,888 - INFO - Updating learning rate to 0.0003276800000000001
+2026-07-31 12:02:21,966 - INFO - Epoch: 9 cost time: 10.072879314422607
+2026-07-31 12:02:51,045 - INFO - Epoch: 9, Steps: 90 | Train Loss: 0.0661795 Vali Loss: 0.7352653 Test Loss: 1.2809821
+2026-07-31 12:02:51,046 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 12:02:51,046 - INFO - Updating learning rate to 0.0002621440000000001
+2026-07-31 12:03:00,560 - INFO - Epoch: 10 cost time: 9.51272201538086
+2026-07-31 12:03:27,196 - INFO - Epoch: 10, Steps: 90 | Train Loss: 0.0806376 Vali Loss: 0.4965294 Test Loss: 0.9763870
+2026-07-31 12:03:27,197 - INFO - EarlyStopping counter: 5 out of 5
+2026-07-31 12:03:27,197 - INFO - Early stopping
+2026-07-31 12:03:28,261 - INFO - >>>>>>>testing : 7-28-CSDI_96_48_CSDI_NYSE_missing_50_ftM_sl96_pl48_cycle24_seed2026<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: test  len: 201
+2026-07-31 12:03:52,606 - INFO - Total Inference Time: 19.2237 s
+2026-07-31 12:03:52,606 - [NYSE_missing_50 | PL:48] - INFO - Total Inference Time: 19.2237 s
+mse:0.16294559997507985, mae:0.32809449048777717
+2026-07-31 12:03:52,634 - INFO - mse:0.16294559997507985, mae:0.32809449048777717
+✅ [成功] 7-28-CSDI_NYSE_mr50_pl48_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path NYSE_missing_50.csv --model_id 7-28-CSDI_96_60 --model CSDI --data NYSE_missing_50 --pred_len 60 --random_seed 2026 --enc_in 5 --dec_in 5 --c_out 5 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 12:04:07,501 - INFO - 模型总的参数数量: 0.6102M
+2026-07-31 12:04:10,632 - INFO - >>>>>>>start training : 7-28-CSDI_96_60_CSDI_NYSE_missing_50_ftM_sl96_pl60_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: train  len: 715
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: val  len: 67
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: test  len: 189
+2026-07-31 12:04:23,976 - INFO - Epoch: 1 cost time: 12.086169719696045
+2026-07-31 12:04:48,922 - INFO - Epoch: 1, Steps: 89 | Train Loss: 0.9038792 Vali Loss: 26540.0605469 Test Loss: 27278.1347656
+2026-07-31 12:04:48,923 - INFO - Validation loss decreased (inf --> 26540.060547).  Saving model ...
+2026-07-31 12:04:49,293 - INFO - Updating learning rate to 0.001
+2026-07-31 12:04:59,383 - INFO - Epoch: 2 cost time: 10.089466571807861
+2026-07-31 12:05:24,197 - INFO - Epoch: 2, Steps: 89 | Train Loss: 0.2688715 Vali Loss: 0.4428000 Test Loss: 0.9244861
+2026-07-31 12:05:24,199 - INFO - Validation loss decreased (26540.060547 --> 0.442800).  Saving model ...
+2026-07-31 12:05:24,574 - INFO - Updating learning rate to 0.001
+2026-07-31 12:05:34,161 - INFO - Epoch: 3 cost time: 9.58575177192688
+2026-07-31 12:05:58,682 - INFO - Epoch: 3, Steps: 89 | Train Loss: 0.1188494 Vali Loss: 0.5728899 Test Loss: 1.0907234
+2026-07-31 12:05:58,683 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 12:05:58,683 - INFO - Updating learning rate to 0.001
+2026-07-31 12:06:10,680 - INFO - Epoch: 4 cost time: 11.995816946029663
+2026-07-31 12:06:35,279 - INFO - Epoch: 4, Steps: 89 | Train Loss: 0.0918074 Vali Loss: 0.4731459 Test Loss: 1.0189676
+2026-07-31 12:06:35,279 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 12:06:35,279 - INFO - Updating learning rate to 0.0008
+2026-07-31 12:06:44,519 - INFO - Epoch: 5 cost time: 9.239593744277954
+2026-07-31 12:07:09,149 - INFO - Epoch: 5, Steps: 89 | Train Loss: 0.0824820 Vali Loss: 0.3407254 Test Loss: 0.8218198
+2026-07-31 12:07:09,150 - INFO - Validation loss decreased (0.442800 --> 0.340725).  Saving model ...
+2026-07-31 12:07:09,436 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 12:07:18,923 - INFO - Epoch: 6 cost time: 9.48601508140564
+2026-07-31 12:07:43,540 - INFO - Epoch: 6, Steps: 89 | Train Loss: 0.0947803 Vali Loss: 0.2580062 Test Loss: 0.6506675
+2026-07-31 12:07:43,541 - INFO - Validation loss decreased (0.340725 --> 0.258006).  Saving model ...
+2026-07-31 12:07:43,795 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 12:07:53,661 - INFO - Epoch: 7 cost time: 9.865601778030396
+2026-07-31 12:08:19,177 - INFO - Epoch: 7, Steps: 89 | Train Loss: 0.0713006 Vali Loss: 0.0390758 Test Loss: 0.2980056
+2026-07-31 12:08:19,177 - INFO - Validation loss decreased (0.258006 --> 0.039076).  Saving model ...
+2026-07-31 12:08:19,663 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 12:08:29,271 - INFO - Epoch: 8 cost time: 9.607442140579224
+2026-07-31 12:08:52,113 - INFO - Epoch: 8, Steps: 89 | Train Loss: 0.0681671 Vali Loss: 0.1970384 Test Loss: 0.5935723
+2026-07-31 12:08:52,114 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 12:08:52,114 - INFO - Updating learning rate to 0.0003276800000000001
+2026-07-31 12:09:01,261 - INFO - Epoch: 9 cost time: 9.146269083023071
+2026-07-31 12:09:24,524 - INFO - Epoch: 9, Steps: 89 | Train Loss: 0.0691369 Vali Loss: 0.2886177 Test Loss: 0.7374940
+2026-07-31 12:09:24,525 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 12:09:24,525 - INFO - Updating learning rate to 0.0002621440000000001
+2026-07-31 12:09:33,583 - INFO - Epoch: 10 cost time: 9.057116031646729
+2026-07-31 12:09:58,396 - INFO - Epoch: 10, Steps: 89 | Train Loss: 0.0837961 Vali Loss: 0.0702591 Test Loss: 0.2964029
+2026-07-31 12:09:58,396 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 12:09:58,397 - INFO - Updating learning rate to 0.0002097152000000001
+2026-07-31 12:10:07,871 - INFO - Epoch: 11 cost time: 9.474057674407959
+2026-07-31 12:10:31,154 - INFO - Epoch: 11, Steps: 89 | Train Loss: 0.0614505 Vali Loss: 0.0625737 Test Loss: 0.3251305
+2026-07-31 12:10:31,154 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 12:10:31,154 - INFO - Updating learning rate to 0.0001677721600000001
+2026-07-31 12:10:40,048 - INFO - Epoch: 12 cost time: 8.8925621509552
+2026-07-31 12:11:03,194 - INFO - Epoch: 12, Steps: 89 | Train Loss: 0.0656136 Vali Loss: 0.0397406 Test Loss: 0.2501370
+2026-07-31 12:11:03,194 - INFO - EarlyStopping counter: 5 out of 5
+2026-07-31 12:11:03,194 - INFO - Early stopping
+2026-07-31 12:11:04,297 - INFO - >>>>>>>testing : 7-28-CSDI_96_60_CSDI_NYSE_missing_50_ftM_sl96_pl60_cycle24_seed2026<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 5，use_miss = 1
+use_miss= 1  flag: test  len: 189
+2026-07-31 12:11:27,339 - INFO - Total Inference Time: 18.7869 s
+2026-07-31 12:11:27,340 - [NYSE_missing_50 | PL:60] - INFO - Total Inference Time: 18.7869 s
+mse:0.2247512419093433, mae:0.39379644323278357
+2026-07-31 12:11:27,342 - INFO - mse:0.2247512419093433, mae:0.39379644323278357
+✅ [成功] 7-28-CSDI_NYSE_mr50_pl60_seed2026
+
+==============================================
+📊 开始处理数据集: Wike2000
+==============================================
+⚠️ 警告: 未找到 Wike2000.sh（忽略大小写）！
+尝试回退使用 weather.sh
+⚠️ 警告: 未找到回退配置 weather.sh！尝试使用 etth1.sh
+✅ 成功加载配置文件: ./etth1.sh
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path Wike2000_missing_50.csv --model_id 7-28-CSDI_96_24 --model CSDI --data Wike2000_missing_50 --pred_len 24 --random_seed 2026 --enc_in 2000 --dec_in 2000 --c_out 2000 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 12:11:38,468 - INFO - 模型总的参数数量: 0.6421M
+2026-07-31 12:11:39,675 - INFO - >>>>>>>start training : 7-28-CSDI_96_24_CSDI_Wike2000_missing_50_ftM_sl96_pl24_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: train  len: 435
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: val  len: 57
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: test  len: 135
+2026-07-31 12:12:35,163 - INFO - Epoch: 1 cost time: 52.040502071380615
+Traceback (most recent call last):
+  File "/opt/data/private/TQNet/run.py", line 227, in <module>
+    exp.train(setting)
+  File "/opt/data/private/TQNet/exp/exp_main.py", line 282, in train
+    vali_loss = self.vali(vali_data, vali_loader, criterion)
+  File "/opt/data/private/TQNet/exp/exp_main.py", line 100, in vali
+    outputs = self.model(**model_kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 692, in forward
+    ) = self.evaluate(
+  File "/opt/data/private/TQNet/models/CSDI.py", line 667, in evaluate
+    samples = self.impute(observed_data, cond_mask, side_info, n_samples)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 348, in impute
+    predicted = self.diffmodel(diff_input, side_info, torch.tensor([t]).to(self.device))
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 168, in forward
+    x, skip_connection = layer(x, cond_info, diffusion_emb)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 109, in forward
+    y = self.forward_time(y, base_shape)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 82, in forward_time
+    y = self.time_layer(y.permute(0, 2, 1)).permute(0, 2, 1)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 438, in forward
+    return self.layers(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/reversible.py", line 150, in forward
+    x = x + g(x, **g_args)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 75, in forward
+    return self.fn(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 86, in forward
+    return self.fn(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 193, in forward
+    x = self.act(x)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/activation.py", line 696, in forward
+    return F.gelu(input, approximate=self.approximate)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.83 GiB. GPU 
+❌ [失败退出, 错误码 1] 7-28-CSDI_Wike2000_mr50_pl24_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path Wike2000_missing_50.csv --model_id 7-28-CSDI_96_36 --model CSDI --data Wike2000_missing_50 --pred_len 36 --random_seed 2026 --enc_in 2000 --dec_in 2000 --c_out 2000 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 12:12:48,864 - INFO - 模型总的参数数量: 0.6421M
+2026-07-31 12:12:49,851 - INFO - >>>>>>>start training : 7-28-CSDI_96_36_CSDI_Wike2000_missing_50_ftM_sl96_pl36_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: train  len: 423
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: val  len: 45
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: test  len: 123
+2026-07-31 12:13:42,370 - INFO - Epoch: 1 cost time: 49.0064492225647
+Traceback (most recent call last):
+  File "/opt/data/private/TQNet/run.py", line 227, in <module>
+    exp.train(setting)
+  File "/opt/data/private/TQNet/exp/exp_main.py", line 282, in train
+    vali_loss = self.vali(vali_data, vali_loader, criterion)
+  File "/opt/data/private/TQNet/exp/exp_main.py", line 100, in vali
+    outputs = self.model(**model_kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 692, in forward
+    ) = self.evaluate(
+  File "/opt/data/private/TQNet/models/CSDI.py", line 667, in evaluate
+    samples = self.impute(observed_data, cond_mask, side_info, n_samples)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 348, in impute
+    predicted = self.diffmodel(diff_input, side_info, torch.tensor([t]).to(self.device))
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 168, in forward
+    x, skip_connection = layer(x, cond_info, diffusion_emb)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 109, in forward
+    y = self.forward_time(y, base_shape)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 82, in forward_time
+    y = self.time_layer(y.permute(0, 2, 1)).permute(0, 2, 1)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 438, in forward
+    return self.layers(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/reversible.py", line 150, in forward
+    x = x + g(x, **g_args)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 75, in forward
+    return self.fn(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 86, in forward
+    return self.fn(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 193, in forward
+    x = self.act(x)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/activation.py", line 696, in forward
+    return F.gelu(input, approximate=self.approximate)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.02 GiB. GPU 
+❌ [失败退出, 错误码 1] 7-28-CSDI_Wike2000_mr50_pl36_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path Wike2000_missing_50.csv --model_id 7-28-CSDI_96_48 --model CSDI --data Wike2000_missing_50 --pred_len 48 --random_seed 2026 --enc_in 2000 --dec_in 2000 --c_out 2000 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 12:13:55,378 - INFO - 模型总的参数数量: 0.6421M
+2026-07-31 12:13:56,144 - INFO - >>>>>>>start training : 7-28-CSDI_96_48_CSDI_Wike2000_missing_50_ftM_sl96_pl48_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: train  len: 411
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: val  len: 33
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: test  len: 111
+2026-07-31 12:14:49,860 - INFO - Epoch: 1 cost time: 48.48689937591553
+Traceback (most recent call last):
+  File "/opt/data/private/TQNet/run.py", line 227, in <module>
+    exp.train(setting)
+  File "/opt/data/private/TQNet/exp/exp_main.py", line 282, in train
+    vali_loss = self.vali(vali_data, vali_loader, criterion)
+  File "/opt/data/private/TQNet/exp/exp_main.py", line 100, in vali
+    outputs = self.model(**model_kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 692, in forward
+    ) = self.evaluate(
+  File "/opt/data/private/TQNet/models/CSDI.py", line 667, in evaluate
+    samples = self.impute(observed_data, cond_mask, side_info, n_samples)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 348, in impute
+    predicted = self.diffmodel(diff_input, side_info, torch.tensor([t]).to(self.device))
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 168, in forward
+    x, skip_connection = layer(x, cond_info, diffusion_emb)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 109, in forward
+    y = self.forward_time(y, base_shape)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 82, in forward_time
+    y = self.time_layer(y.permute(0, 2, 1)).permute(0, 2, 1)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 438, in forward
+    return self.layers(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/reversible.py", line 149, in forward
+    x = x + f(x, **f_args)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 75, in forward
+    return self.fn(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 318, in forward
+    global_out = self.global_attn_fn(q, k, v, kv_mask = kv_mask)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 215, in linear_attn
+    k = k.softmax(dim=-2)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 564.00 MiB. GPU 
+❌ [失败退出, 错误码 1] 7-28-CSDI_Wike2000_mr50_pl48_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path Wike2000_missing_50.csv --model_id 7-28-CSDI_96_60 --model CSDI --data Wike2000_missing_50 --pred_len 60 --random_seed 2026 --enc_in 2000 --dec_in 2000 --c_out 2000 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 12:15:00,963 - INFO - 模型总的参数数量: 0.6421M
+2026-07-31 12:15:02,079 - INFO - >>>>>>>start training : 7-28-CSDI_96_60_CSDI_Wike2000_missing_50_ftM_sl96_pl60_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: train  len: 399
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: val  len: 21
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: test  len: 99
+2026-07-31 12:15:54,273 - INFO - Epoch: 1 cost time: 48.86738300323486
+Traceback (most recent call last):
+  File "/opt/data/private/TQNet/run.py", line 227, in <module>
+    exp.train(setting)
+  File "/opt/data/private/TQNet/exp/exp_main.py", line 282, in train
+    vali_loss = self.vali(vali_data, vali_loader, criterion)
+  File "/opt/data/private/TQNet/exp/exp_main.py", line 100, in vali
+    outputs = self.model(**model_kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 692, in forward
+    ) = self.evaluate(
+  File "/opt/data/private/TQNet/models/CSDI.py", line 667, in evaluate
+    samples = self.impute(observed_data, cond_mask, side_info, n_samples)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 348, in impute
+    predicted = self.diffmodel(diff_input, side_info, torch.tensor([t]).to(self.device))
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 168, in forward
+    x, skip_connection = layer(x, cond_info, diffusion_emb)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 109, in forward
+    y = self.forward_time(y, base_shape)
+  File "/opt/data/private/TQNet/models/CSDI.py", line 82, in forward_time
+    y = self.time_layer(y.permute(0, 2, 1)).permute(0, 2, 1)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 438, in forward
+    return self.layers(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/reversible.py", line 149, in forward
+    x = x + f(x, **f_args)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 75, in forward
+    return self.fn(x, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 318, in forward
+    global_out = self.global_attn_fn(q, k, v, kv_mask = kv_mask)
+  File "/opt/conda/envs/csdi/lib/python3.10/site-packages/linear_attention_transformer/linear_attention_transformer.py", line 214, in linear_attn
+    q = q.softmax(dim=-1)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 610.00 MiB. GPU 
+❌ [失败退出, 错误码 1] 7-28-CSDI_Wike2000_mr50_pl60_seed2026
+
+🎉 所有实验调度结束！您可以打开 training_progress.json 查看具体结果。

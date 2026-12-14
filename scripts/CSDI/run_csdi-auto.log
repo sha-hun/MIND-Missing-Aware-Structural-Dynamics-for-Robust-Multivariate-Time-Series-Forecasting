@@ -1,0 +1,93 @@
+nohup: ignoring input
+
+==============================================
+📊 开始处理数据集: Wike2000
+==============================================
+⚠️ 警告: 未找到 Wike2000.sh（忽略大小写）！
+尝试回退使用 weather.sh
+⚠️ 警告: 未找到回退配置 weather.sh！尝试使用 etth1.sh
+✅ 成功加载配置文件: ./etth1.sh
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path Wike2000_missing_50.csv --model_id 7-28-CSDI_96_60 --model CSDI --data Wike2000_missing_50 --pred_len 60 --random_seed 2026 --enc_in 2000 --dec_in 2000 --c_out 2000 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 11:15:21,822 - INFO - 模型总的参数数量: 0.6421M
+2026-07-31 11:15:23,253 - INFO - >>>>>>>start training : 7-28-CSDI_96_60_CSDI_Wike2000_missing_50_ftM_sl96_pl60_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: train  len: 399
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: val  len: 21
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: test  len: 99
+2026-07-31 11:16:44,099 - INFO - Epoch: 1 cost time: 75.06164121627808
+2026-07-31 11:49:09,033 - INFO - Epoch: 1, Steps: 49 | Train Loss: 0.9746057 Vali Loss: 39578.8906250 Test Loss: 39495.0664062
+2026-07-31 11:49:09,040 - INFO - Validation loss decreased (inf --> 39578.890625).  Saving model ...
+2026-07-31 11:49:09,658 - INFO - Updating learning rate to 0.001
+2026-07-31 11:50:20,376 - INFO - Epoch: 2 cost time: 70.71670889854431
+2026-07-31 12:15:58,944 - INFO - Epoch: 2, Steps: 49 | Train Loss: 0.4134449 Vali Loss: 1197.5104980 Test Loss: 1581.3719482
+2026-07-31 12:15:58,944 - INFO - Validation loss decreased (39578.890625 --> 1197.510498).  Saving model ...
+2026-07-31 12:15:59,213 - INFO - Updating learning rate to 0.001
+2026-07-31 12:16:57,977 - INFO - Epoch: 3 cost time: 58.76308012008667
+2026-07-31 12:37:17,839 - INFO - Epoch: 3, Steps: 49 | Train Loss: 0.2799365 Vali Loss: 1802.7705078 Test Loss: 1576.0688477
+2026-07-31 12:37:17,842 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 12:37:17,843 - INFO - Updating learning rate to 0.001
+2026-07-31 12:38:12,509 - INFO - Epoch: 4 cost time: 54.664875984191895
+2026-07-31 12:57:29,933 - INFO - Epoch: 4, Steps: 49 | Train Loss: 0.2792724 Vali Loss: 1342.5881348 Test Loss: 1359.3964844
+2026-07-31 12:57:29,939 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 12:57:29,939 - INFO - Updating learning rate to 0.0008
+2026-07-31 12:58:19,508 - INFO - Epoch: 5 cost time: 49.56808567047119
+2026-07-31 13:18:41,477 - INFO - Epoch: 5, Steps: 49 | Train Loss: 0.2510355 Vali Loss: 1528.3416748 Test Loss: 1334.9309082
+2026-07-31 13:18:41,478 - INFO - EarlyStopping counter: 3 out of 5
+2026-07-31 13:18:41,478 - INFO - Updating learning rate to 0.0006400000000000002
+2026-07-31 13:19:22,081 - INFO - Epoch: 6 cost time: 40.60251760482788
+2026-07-31 13:38:35,182 - INFO - Epoch: 6, Steps: 49 | Train Loss: 0.2690427 Vali Loss: 1751.7407227 Test Loss: 1345.4353027
+2026-07-31 13:38:35,183 - INFO - EarlyStopping counter: 4 out of 5
+2026-07-31 13:38:35,183 - INFO - Updating learning rate to 0.0005120000000000001
+2026-07-31 13:39:23,813 - INFO - Epoch: 7 cost time: 48.62878060340881
+2026-07-31 13:59:45,548 - INFO - Epoch: 7, Steps: 49 | Train Loss: 0.2574365 Vali Loss: 1096.3294678 Test Loss: 1331.1322021
+2026-07-31 13:59:45,548 - INFO - Validation loss decreased (1197.510498 --> 1096.329468).  Saving model ...
+2026-07-31 13:59:45,815 - INFO - Updating learning rate to 0.0004096000000000001
+2026-07-31 14:00:28,628 - INFO - Epoch: 8 cost time: 42.813008069992065
+2026-07-31 14:19:45,783 - INFO - Epoch: 8, Steps: 49 | Train Loss: 0.2507610 Vali Loss: 1092.4482422 Test Loss: 1327.7285156
+2026-07-31 14:19:45,784 - INFO - Validation loss decreased (1096.329468 --> 1092.448242).  Saving model ...
+2026-07-31 14:19:46,016 - INFO - Updating learning rate to 0.0003276800000000001
+2026-07-31 14:20:30,940 - INFO - Epoch: 9 cost time: 44.922945976257324
+2026-07-31 14:40:38,097 - INFO - Epoch: 9, Steps: 49 | Train Loss: 0.2369564 Vali Loss: 1516.2459717 Test Loss: 1324.8381348
+2026-07-31 14:40:38,123 - INFO - EarlyStopping counter: 1 out of 5
+2026-07-31 14:40:38,124 - INFO - Updating learning rate to 0.0002621440000000001
+2026-07-31 14:41:22,903 - INFO - Epoch: 10 cost time: 44.77903127670288
+2026-07-31 15:05:17,536 - INFO - Epoch: 10, Steps: 49 | Train Loss: 0.2178524 Vali Loss: 1512.9543457 Test Loss: 1323.4871826
+2026-07-31 15:05:17,542 - INFO - EarlyStopping counter: 2 out of 5
+2026-07-31 15:05:17,542 - INFO - Updating learning rate to 0.0002097152000000001
+2026-07-31 15:05:53,554 - INFO - Epoch: 11 cost time: 36.009615421295166
+❌ [失败退出, 错误码 -15] 7-28-CSDI_Wike2000_mr50_pl60_seed2026
+⚠️ 提示: 参数冲突！保留命令行输入，忽略配置文件修改: --random_seed (保持为 2026，丢弃新值 $random_seed)
+🚀 Running: python -u run.py --root_path ./dataset/ --data_path Wike2000_missing_50.csv --model_id 7-28-CSDI_96_48 --model CSDI --data Wike2000_missing_50 --pred_len 48 --random_seed 2026 --enc_in 2000 --dec_in 2000 --c_out 2000 --seq_len 96 --features M --patience 5 --itr 1 --learning_rate 0.001 --gpu 0 --batch_size 8 --use_miss 1
+
+🔍 发现 CSDI 模型的专属参数添加函数，正在调用...
+Use GPU: cuda:0
+✅Successfully loaded model CSDI.
+2026-07-31 15:16:07,601 - INFO - 模型总的参数数量: 0.6421M
+2026-07-31 15:16:08,465 - INFO - >>>>>>>start training : 7-28-CSDI_96_48_CSDI_Wike2000_missing_50_ftM_sl96_pl48_cycle24_seed2026>>>>>>>>>>>>>>>>>>>>>>>>>>
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: train  len: 411
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: val  len: 33
+使用 Dataset_Miss 处理缺失数据集
+数据集特征维度 enc_in = 2000，use_miss = 1
+use_miss= 1  flag: test  len: 111
+2026-07-31 15:16:55,859 - INFO - Epoch: 1 cost time: 41.179877281188965
+2026-07-31 15:55:23,742 - INFO - Epoch: 1, Steps: 51 | Train Loss: 0.9717568 Vali Loss: 38750.9257812 Test Loss: 39023.5898438
+2026-07-31 15:55:23,742 - INFO - Validation loss decreased (inf --> 38750.925781).  Saving model ...
+2026-07-31 15:55:24,074 - INFO - Updating learning rate to 0.001
+2026-07-31 15:56:15,551 - INFO - Epoch: 2 cost time: 51.47659492492676
+2026-07-31 16:34:03,837 - INFO - Epoch: 2, Steps: 51 | Train Loss: 0.3969418 Vali Loss: 1304.6600342 Test Loss: 1657.6105957
+2026-07-31 16:34:03,849 - INFO - Validation loss decreased (38750.925781 --> 1304.660034).  Saving model ...
+2026-07-31 16:34:04,634 - INFO - Updating learning rate to 0.001
